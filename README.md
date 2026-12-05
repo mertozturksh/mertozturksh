@@ -1,6 +1,6 @@
 # Hi, I'm Mert 👋
 
-💻 Software Engineer currently working as a Backend Developer at **Jotform**.
+💻 Software Engineer currently working as a Backend Developer at [**Jotform**](https://github.com/jotform).
 
 🎓 Computer Engineering graduate.
 
