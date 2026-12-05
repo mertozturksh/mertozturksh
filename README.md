@@ -1,4 +1,3 @@
-
 # Hi, I'm Mert 👋
 
 💻 Software Engineer currently working as a Backend Developer at **Jotform**.
@@ -9,7 +8,7 @@
 
 📌 My professional contributions at Jotform are made through a [separate GitHub account](https://github.com/mertozturkjf). This profile primarily reflects my personal projects and contributions.
 
-📄 [My CV](https://github.com/mertozturksh/mertozturksh/blob/main/Ismail%20Mert%20Ozturk%20CV.pdf)
+📄 [My CV](https://github.com/user-attachments/files/35915909/Ismail.Mert.Ozturk.CV.2026.pdf)
 
 ## 📫 Connect with Me
 
